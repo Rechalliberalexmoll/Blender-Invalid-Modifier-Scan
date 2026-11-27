@@ -3,11 +3,11 @@
 # ==========================
 bl_info = {
     "name": "Invalid Modifier Scan Lite",
-    "author": "You",
+    "author": "RCLAM",
     "version": (1, 0, 0),
     "blender": (3, 0, 0),
     "location": "View3D > Sidebar > Invalid Mod",
-    "description": "Only list Boolean & Shrinkwrap with missing targets",
+    "description": "List Boolean & Shrinkwrap modifiers whose target object is missing",
     "category": "Development",
 }
 
